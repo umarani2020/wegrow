@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+
+# Django database
+*.sqlite3
+
+# Node modules
+node_modules/
+
+# Frontend build
+dist/
+build/
+
+# Unwanted folders
+softskills/
+streamlitpractice/
+streamlitworkshop/
+vuejs/
+web development/
+workshop/
